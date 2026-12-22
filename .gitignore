@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-playables/
+release/
+screenshots/
+docs/
+supermarket-dribble/
+*.log
